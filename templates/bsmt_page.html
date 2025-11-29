@@ -1,0 +1,79 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College of Maritime Education (BSMT)</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="stylesheet" href="{% static 'css/bsmt.css' %}">
+</head>
+<body>
+
+    <!-- Back Button -->
+    <div class="back-button">
+        <a href="{% url 'main_page' %}" class="back-link">Back to Colleges</a>
+    </div>
+
+    <!-- Header Section -->
+    <div class="header-section">
+        <div class="college-logo">
+            <img src="{% static 'images/bsmt-logo.png' %}" alt="BSMT Logo">
+        </div>
+        <h1 class="college-title">COLLEGE OF MARITIME EDUCATION (BSMT)</h1>
+    </div>
+
+    <!-- Main Content -->
+    <div class="content-wrapper">
+
+        <!-- About Section -->
+        <div class="about-section">
+            <h2>About BSMT</h2>
+            <p>
+                The College of Maritime Education is an Educational and Training institution 
+                for Officers in charge of Navigational Watch required under Regulation 11/1, 
+                paragraph 2.5 of the STCW Convention, 1978, as amended.
+            </p>
+        </div>
+
+        <!-- Sponsors Section -->
+        <div class="sponsors-section">
+            <h2>SPONSORS</h2>
+
+            <div class="sponsors-grid">
+
+                <div class="sponsor-card">
+                    <div class="sponsor-logo">
+                        <img src="{% static 'images/hcdc-logo.png' %}" alt="HCDC">
+                    </div>
+                    <h3>HCDC</h3>
+                </div>
+
+                <div class="sponsor-card">
+                    <div class="sponsor-logo">
+                        <img src="{% static 'images/hcdc-logo.png' %}" alt="HCDC">
+                    </div>
+                    <h3>HCDC</h3>
+                </div>
+
+                <div class="sponsor-card">
+                    <div class="sponsor-logo">
+                        <img src="{% static 'images/hcdc-logo.png' %}" alt="HCDC">
+                    </div>
+                    <h3>HCDC</h3>
+                </div>
+
+                <div class="sponsor-card">
+                    <div class="sponsor-logo">
+                        <img src="{% static 'images/hcdc-logo.png' %}" alt="HCDC">
+                    </div>
+                    <h3>HCDC</h3>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>

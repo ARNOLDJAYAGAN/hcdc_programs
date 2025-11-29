@@ -1,0 +1,88 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School of Teacher Education (STE)</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="stylesheet" href="{% static 'css/ste.css' %}">
+</head>
+
+<body>
+    <div class="college-detail-container">
+
+        <!-- HEADER -->
+        <div class="college-header">
+            <div class="header-content">
+                <div class="college-logo-large">
+                    <img src="{% static 'images/ste-logo.png' %}" alt="STE Logo">
+                </div>
+                <h1 class="college-title">SCHOOL OF TEACHER EDUCATION (STE)</h1>
+            </div>
+        </div>
+
+        <!-- BACK BUTTON -->
+        <div class="back-button-section">
+            <a href="{% url 'main_page' %}" class="back-button">
+                <span class="arrow">←</span> Back to Colleges
+            </a>
+        </div>
+
+        <!-- MAIN CONTENT -->
+        <div class="content-wrapper">
+
+            <!-- LEFT SIDE – DESCRIPTION -->
+            <div class="description-section">
+                <div class="description-box">
+                    <p class="description-text">
+                        The School of Teacher Education shapes the minds and hearts of students who aspire to become 
+                        knowledge professionals—teachers, educational managers, trainers, and researchers—whose 
+                        service extends from the Philippines to the global community.  
+                        We train you to become education specialists capable of working with multicultural learners 
+                        of diverse abilities and with learning communities of varying orientations.
+                    </p>
+                </div>
+            </div>
+
+            <!-- RIGHT SIDE – SPONSORS -->
+            <div class="sponsors-section">
+                <h2 class="sponsors-title">SPONSORS</h2>
+
+                <div class="sponsors-grid">
+
+                    <div class="sponsor-item">
+                        <div class="sponsor-logo">
+                            <img src="{% static 'images/hcdc-logo.png' %}" alt="HCDC">
+                        </div>
+                        <p class="sponsor-name">HCDC</p>
+                    </div>
+
+                    <div class="sponsor-item">
+                        <div class="sponsor-logo">
+                            <img src="{% static 'images/hcdc-logo.png' %}" alt="HCDC">
+                        </div>
+                        <p class="sponsor-name">HCDC</p>
+                    </div>
+
+                    <div class="sponsor-item">
+                        <div class="sponsor-logo">
+                            <img src="{% static 'images/hcdc-logo.png' %}" alt="HCDC">
+                        </div>
+                        <p class="sponsor-name">HCDC</p>
+                    </div>
+
+                    <div class="sponsor-item">
+                        <div class="sponsor-logo">
+                            <img src="{% static 'images/hcdc-logo.png' %}" alt="HCDC">
+                        </div>
+                        <p class="sponsor-name">HCDC</p>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>

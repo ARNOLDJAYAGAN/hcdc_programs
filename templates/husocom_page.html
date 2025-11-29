@@ -1,0 +1,78 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College of Humanities, Social Science and Communication (HuSoCom)</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="stylesheet" href="{% static 'css/husocom.css' %}">
+</head>
+<body>
+    <div class="college-detail-container">
+        <!-- Header Section -->
+        <div class="college-header">
+            <div class="header-content">
+                <div class="college-logo-large">
+                    <img src="{% static 'images/husocom-logo.png' %}" alt="HuSoCom Logo">
+                </div>
+                <h1 class="college-title">COLLEGE OF HUMANITIES, SOCIAL SCIENCE AND COMMUNICATION (HuSoCom)</h1>
+            </div>
+        </div>
+
+        <!-- Back Button -->
+        <div class="back-button-section">
+            <a href="{% url 'main_page' %}" class="back-button">
+                <span class="arrow">←</span> Back to Colleges
+            </a>
+        </div>
+
+        <!-- Main Content -->
+        <div class="content-wrapper">
+            <!-- Left Column - Description -->
+            <div class="description-section">
+                <div class="description-box">
+                    <p class="description-text">
+                        The College of Humanities, Social Science and Communication of Holy Cross of Davao College, envisions to produce competent and ethical professional motivated by genuine stewardship for a just and humane society.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Right Column - Sponsors -->
+            <div class="sponsors-section">
+                <h2 class="sponsors-title">SPONSORS</h2>
+                
+                <div class="sponsors-grid">
+                    <div class="sponsor-item">
+                        <div class="sponsor-logo">
+                            <img src="{% static 'images/hcdc-logo.png' %}" alt="HCDC">
+                        </div>
+                        <p class="sponsor-name">HCDC</p>
+                    </div>
+
+                    <div class="sponsor-item">
+                        <div class="sponsor-logo">
+                            <img src="{% static 'images/hcdc-logo.png' %}" alt="HCDC">
+                        </div>
+                        <p class="sponsor-name">HCDC</p>
+                    </div>
+
+                    <div class="sponsor-item">
+                        <div class="sponsor-logo">
+                            <img src="{% static 'images/hcdc-logo.png' %}" alt="HCDC">
+                        </div>
+                        <p class="sponsor-name">HCDC</p>
+                    </div>
+
+                    <div class="sponsor-item">
+                        <div class="sponsor-logo">
+                            <img src="{% static 'images/hcdc-logo.png' %}" alt="HCDC">
+                        </div>
+                        <p class="sponsor-name">HCDC</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

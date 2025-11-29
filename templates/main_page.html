@@ -1,0 +1,82 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colleges & Program</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <a href="#" class="back-link">MAIN PAGE</a>
+        </div>
+
+        <div class="title-section">
+            <div class="logo">
+                <img src="{% static 'images/logo.png' %}" alt="University Logo">
+            </div>
+            <h1 class="main-title">COLLEGES & PROGRAM</h1>
+        </div>
+
+        <div class="colleges-grid">
+            <!-- Row 1 -->
+            <a href="{% url 'cet_page' %}" class="college-card-link">
+                <div class="college-card">
+                    <div class="college-icon">
+                        <img src="{% static 'images/cet-logo.png' %}" alt="CET Logo">
+                    </div>
+                    <h3>College of Engineering &<br>Technology (CET)</h3>
+                </div>
+            </a>
+
+            <a href="{% url 'sbme_page' %}" class="college-card-link">
+                <div class="college-card">
+                    <div class="college-icon">
+                        <img src="{% static 'images/sbme-logo.png' %}" alt="SBME Logo">
+                    </div>
+                    <h3>School of Business &<br>Management Education<br>(SBME)</h3>
+                </div>
+            </a>
+
+            <a href="{% url 'ste_page' %}" class="college-card-link">
+                <div class="college-card">
+                    <div class="college-icon">
+                        <img src="{% static 'images/ste-logo.png' %}" alt="STE Logo">
+                    </div>
+                    <h3>School of Teacher<br>Education<br>(STE)</h3>
+                </div>
+            </a>
+
+            <!-- Row 2 -->
+            <a href="{% url 'husocom_page' %}" class="college-card-link">
+                <div class="college-card">
+                    <div class="college-icon">
+                        <img src="{% static 'images/husocom-logo.png' %}" alt="HuSoCom Logo">
+                    </div>
+                    <h3>School of Humanities,<br>Social Science &<br>Communication<br>(HuSoCom)</h3>
+                </div>
+            </a>
+
+            <a href="{% url 'bsmt_page' %}" class="college-card-link">
+                <div class="college-card">
+                    <div class="college-icon">
+                        <img src="{% static 'images/bsmt-logo.png' %}" alt="BSMT Logo">
+                    </div>
+                    <h3>College of Maritime<br>Education (BSMT)</h3>
+                </div>
+            </a>
+
+            <a href="{% url 'ccje_page' %}" class="college-card-link">
+                <div class="college-card">
+                    <div class="college-icon">
+                        <img src="{% static 'images/ccje-logo.png' %}" alt="CCJE Logo">
+                    </div>
+                    <h3>College of Criminal Justice<br>Education (CCJE)</h3>
+                </div>
+            </a>
+        </div>
+    </div>
+</body>
+</html>

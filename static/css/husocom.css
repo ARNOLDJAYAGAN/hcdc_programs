@@ -1,0 +1,210 @@
+/* Page Container */
+.college-detail-container {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f3d9f7 0%, #f8e6ff 100%);
+    padding: 40px;
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+/* Header */
+.college-header {
+    background: linear-gradient(135deg, #a855f7 0%, #d946ef 50%, #ec4899 100%);
+    border-radius: 15px;
+    padding: 35px 55px;
+    margin-bottom: 35px;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+    animation: slideDown 0.6s ease;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.college-logo-large {
+    width: 110px;
+    height: 110px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.college-logo-large img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+
+.college-title {
+    color: white;
+    font-size: 36px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-family: "Georgia", serif;
+    font-style: italic;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.25);
+}
+
+/* Back Button */
+.back-button-section {
+    margin-bottom: 30px;
+}
+
+.back-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: white;
+    color: #4b5563;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.12);
+    transition: all 0.3s ease;
+}
+
+.back-button:hover {
+    background: #f3f4f6;
+    transform: translateX(-6px);
+    box-shadow: 0 5px 12px rgba(0,0,0,0.18);
+}
+
+.arrow {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Layout Grid */
+.content-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+/* Description Box */
+.description-box {
+    background: #f1e7fc;
+    border-radius: 12px;
+    padding: 40px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    animation: fadeIn 0.8s ease;
+}
+
+.description-text {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #374151;
+    text-align: justify;
+    font-weight: 600;
+}
+
+/* Sponsors Section */
+.sponsors-section {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 45px;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+    animation: fadeIn 0.8s ease;
+}
+
+.sponsors-title {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 800;
+    color: #4b5563;
+    margin-bottom: 40px;
+    letter-spacing: 2px;
+}
+
+.sponsors-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px;
+}
+
+.sponsor-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    transition: transform 0.3s ease;
+}
+
+.sponsor-item:hover {
+    transform: translateY(-5px);
+}
+
+.sponsor-logo {
+    width: 130px;
+    height: 130px;
+    padding: 18px;
+    border-radius: 12px;
+    background: #fafafa;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.10);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sponsor-logo img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.sponsor-name {
+    font-size: 16px;
+    font-weight: 700;
+    color: #374151;
+    margin: 0;
+    text-align: center;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 968px) {
+    .content-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .college-title {
+        font-size: 28px;
+        text-align: center;
+    }
+
+    .header-content {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 640px) {
+    .college-detail-container {
+        padding: 20px;
+    }
+
+    .college-title {
+        font-size: 22px;
+    }
+
+    .sponsors-grid {
+        grid-template-columns: 1fr;
+    }
+}
