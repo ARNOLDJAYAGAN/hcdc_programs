@@ -203,6 +203,17 @@ body {
 .college-card:hover h3 {
     color: #dc2626;
 }
+/* Top bar container */
+.top-bar {
+    width: 100%;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: flex-end;
+    background-color: #f5f5f5;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
 
 /* Animations */
 @keyframes fadeInDown {

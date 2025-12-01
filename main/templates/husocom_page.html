@@ -1,6 +1,7 @@
 {% load static %}
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,9 +13,17 @@
 <body>
     <div class="container">
 
+    <!-- Top Bar with Logout -->
+    <div class="top-bar">
+        <form action="{% url 'account:logout' %}" method="post">
+            {% csrf_token %}
+            <button type="submit" class="logout-button">Logout</button>
+        </form>
+    </div>
+
         <!-- Back Button -->
         <div class="back-button">
-            <a href="{% url 'main_page' %}" class="back-link">Back to Colleges</a>
+            <a href="{% url 'main:login_redirect' %}" class="back-link">Back to Colleges</a>
         </div>
 
         <!-- Header -->
@@ -29,8 +38,6 @@
 
         <!-- Content -->
         <div class="content-wrapper">
-
-            <!-- About -->
             <div class="about-section">
                 <h2>About CET</h2>
                 <p>
@@ -40,44 +47,37 @@
                 </p>
             </div>
 
-            <!-- Sponsors -->
             <div class="sponsors-section">
                 <h2>SPONSORS</h2>
-
                 <div class="sponsors-grid">
-
                     <div class="sponsor-card">
                         <div class="sponsor-logo">
                             <img src="{% static 'images/ncgc-logo.png' %}" alt="NCGC">
                         </div>
                         <h3>NCGC</h3>
                     </div>
-
                     <div class="sponsor-card">
                         <div class="sponsor-logo">
                             <img src="{% static 'images/codechum-logo.png' %}" alt="CODECHUM">
                         </div>
                         <h3>CODECHUM</h3>
                     </div>
-
                     <div class="sponsor-card">
                         <div class="sponsor-logo">
                             <img src="{% static 'images/cet-lms-logo.png' %}" alt="CET-LMS">
                         </div>
                         <h3>CET-LMS</h3>
                     </div>
-
                     <div class="sponsor-card">
                         <div class="sponsor-logo">
                             <img src="{% static 'images/gamer-lounge-logo.png' %}" alt="GAMER LOUNGE">
                         </div>
                         <h3>GAMER LOUNGE</h3>
                     </div>
-
                 </div>
             </div>
-
-        </div>  
+        </div>
     </div>
 </body>
+
 </html>

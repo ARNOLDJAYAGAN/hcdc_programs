@@ -1,6 +1,7 @@
 {% load static %}
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,6 +9,7 @@
     <link rel="stylesheet" href="{% static 'css/style.css' %}">
     <link rel="stylesheet" href="{% static 'css/ccje.css' %}">
 </head>
+
 <body>
     <div class="college-detail-container">
         <!-- Header Section -->
@@ -20,9 +22,17 @@
             </div>
         </div>
 
+<!-- Top Bar with Logout -->
+<div class="top-bar">
+    <form action="{% url 'account:logout' %}" method="post">
+        {% csrf_token %}
+        <button type="submit" class="logout-button">Logout</button>
+    </form>
+</div>
+
         <!-- Back Button -->
         <div class="back-button-section">
-            <a href="{% url 'main_page' %}" class="back-button">
+            <a href="{% url 'main:login_redirect' %}" class="back-button">
                 <span class="arrow">←</span> Back to Colleges
             </a>
         </div>
@@ -33,7 +43,9 @@
             <div class="description-section">
                 <div class="description-box">
                     <p class="description-text">
-                        The College OF Criminal Justice Education produce graduates who will lead the nation in addressing the vital problem of crime prevention and control thereby meeting the demands of the people and the country.
+                        The College OF Criminal Justice Education produces graduates who will lead the nation in
+                        addressing the vital problem of crime prevention and control, thereby meeting the demands of the
+                        people and the country.
                     </p>
                 </div>
             </div>
@@ -41,38 +53,20 @@
             <!-- Right Column - Sponsors -->
             <div class="sponsors-section">
                 <h2 class="sponsors-title">SPONSORS</h2>
-                
+
                 <div class="sponsors-grid">
+                    {% for i in "1234" %}
                     <div class="sponsor-item">
                         <div class="sponsor-logo">
                             <img src="{% static 'images/hcdc-logo.png' %}" alt="HCDC">
                         </div>
                         <p class="sponsor-name">HCDC</p>
                     </div>
-
-                    <div class="sponsor-item">
-                        <div class="sponsor-logo">
-                            <img src="{% static 'images/hcdc-logo.png' %}" alt="HCDC">
-                        </div>
-                        <p class="sponsor-name">HCDC</p>
-                    </div>
-
-                    <div class="sponsor-item">
-                        <div class="sponsor-logo">
-                            <img src="{% static 'images/hcdc-logo.png' %}" alt="HCDC">
-                        </div>
-                        <p class="sponsor-name">HCDC</p>
-                    </div>
-
-                    <div class="sponsor-item">
-                        <div class="sponsor-logo">
-                            <img src="{% static 'images/hcdc-logo.png' %}" alt="HCDC">
-                        </div>
-                        <p class="sponsor-name">HCDC</p>
-                    </div>
+                    {% endfor %}
                 </div>
             </div>
         </div>
     </div>
 </body>
+
 </html>

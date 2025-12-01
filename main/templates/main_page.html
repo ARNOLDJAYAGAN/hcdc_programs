@@ -1,16 +1,27 @@
 {% load static %}
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Colleges & Program</title>
     <link rel="stylesheet" href="{% static 'css/style.css' %}">
 </head>
+
 <body>
+<!-- Top Bar with Logout -->
+<div class="top-bar">
+    <form action="{% url 'account:logout' %}" method="post">
+        {% csrf_token %}
+        <button type="submit" class="logout-button">Logout</button>
+    </form>
+</div>
+
+
     <div class="container">
         <div class="header">
-            <a href="#" class="back-link">MAIN PAGE</a>
+            <a href="{% url 'main:login_redirect' %}" class="back-link">MAIN PAGE</a>
         </div>
 
         <div class="title-section">
@@ -22,7 +33,7 @@
 
         <div class="colleges-grid">
             <!-- Row 1 -->
-            <a href="{% url 'cet_page' %}" class="college-card-link">
+            <a href="{% url 'main:cet_page' %}" class="college-card-link">
                 <div class="college-card">
                     <div class="college-icon">
                         <img src="{% static 'images/cet-logo.png' %}" alt="CET Logo">
@@ -31,7 +42,7 @@
                 </div>
             </a>
 
-            <a href="{% url 'sbme_page' %}" class="college-card-link">
+            <a href="{% url 'main:sbme_page' %}" class="college-card-link">
                 <div class="college-card">
                     <div class="college-icon">
                         <img src="{% static 'images/sbme-logo.png' %}" alt="SBME Logo">
@@ -40,7 +51,7 @@
                 </div>
             </a>
 
-            <a href="{% url 'ste_page' %}" class="college-card-link">
+            <a href="{% url 'main:ste_page' %}" class="college-card-link">
                 <div class="college-card">
                     <div class="college-icon">
                         <img src="{% static 'images/ste-logo.png' %}" alt="STE Logo">
@@ -50,7 +61,7 @@
             </a>
 
             <!-- Row 2 -->
-            <a href="{% url 'husocom_page' %}" class="college-card-link">
+            <a href="{% url 'main:husocom_page' %}" class="college-card-link">
                 <div class="college-card">
                     <div class="college-icon">
                         <img src="{% static 'images/husocom-logo.png' %}" alt="HuSoCom Logo">
@@ -59,7 +70,7 @@
                 </div>
             </a>
 
-            <a href="{% url 'bsmt_page' %}" class="college-card-link">
+            <a href="{% url 'main:bsmt_page' %}" class="college-card-link">
                 <div class="college-card">
                     <div class="college-icon">
                         <img src="{% static 'images/bsmt-logo.png' %}" alt="BSMT Logo">
@@ -68,7 +79,7 @@
                 </div>
             </a>
 
-            <a href="{% url 'ccje_page' %}" class="college-card-link">
+            <a href="{% url 'main:ccje_page' %}" class="college-card-link">
                 <div class="college-card">
                     <div class="college-icon">
                         <img src="{% static 'images/ccje-logo.png' %}" alt="CCJE Logo">
@@ -79,4 +90,5 @@
         </div>
     </div>
 </body>
+
 </html>

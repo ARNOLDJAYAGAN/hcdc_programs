@@ -1,8 +1,11 @@
 from django.urls import path
 from . import views
 
+app_name = 'main'  # This sets the namespace for URL reversing
+
 urlpatterns = [
-    path('', views.main_page, name='main_page'),
+    # acts as main page / root
+    path('', views.login_redirect, name='login_redirect'),
     path('cet/', views.cet_page, name='cet_page'),
     path('sbme/', views.sbme_page, name='sbme_page'),
     path('ste/', views.ste_page, name='ste_page'),

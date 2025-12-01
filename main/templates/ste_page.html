@@ -4,51 +4,60 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>School of Business & Management Education (SBME)</title>
+    <title>School of Teacher Education (STE)</title>
     <link rel="stylesheet" href="{% static 'css/style.css' %}">
-    <link rel="stylesheet" href="{% static 'css/sbme.css' %}">
+    <link rel="stylesheet" href="{% static 'css/ste.css' %}">
 </head>
+
 <body>
     <div class="college-detail-container">
-        <!-- Header Section -->
+
+        <!-- HEADER -->
         <div class="college-header">
             <div class="header-content">
                 <div class="college-logo-large">
-                    <img src="{% static 'images/sbme-logo.png' %}" alt="SBME Logo">
+                    <img src="{% static 'images/ste-logo.png' %}" alt="STE Logo">
                 </div>
-                <h1 class="college-title">SCHOOL OF BUSINESS & MANAGEMENT EDUCATION (SBME)</h1>
+                <h1 class="college-title">SCHOOL OF TEACHER EDUCATION (STE)</h1>
             </div>
         </div>
+<!-- Top Bar with Logout -->
+<div class="top-bar">
+    <form action="{% url 'account:logout' %}" method="post">
+        {% csrf_token %}
+        <button type="submit" class="logout-button">Logout</button>
+    </form>
+</div>
 
-        <!-- Back Button -->
+
+        <!-- BACK BUTTON -->
         <div class="back-button-section">
-            <a href="{% url 'main_page' %}" class="back-button">
+            <a href="{% url 'main:login_redirect' %}" class="back-link">Back to Colleges</a>
                 <span class="arrow">←</span> Back to Colleges
             </a>
         </div>
 
-        <!-- Main Content -->
+        <!-- MAIN CONTENT -->
         <div class="content-wrapper">
-            <!-- Left Column - Description -->
+
+            <!-- LEFT SIDE – DESCRIPTION -->
             <div class="description-section">
                 <div class="description-box">
                     <p class="description-text">
-                        The School of Business & Management Education is committed to foster academic excellence through relevance christian business courses, scholary research, and responsive community outreach in the development of global competitive student who values business ethic standards with there different academic program.
+                        The School of Teacher Education shapes the minds and hearts of students who aspire to become 
+                        knowledge professionals—teachers, educational managers, trainers, and researchers—whose 
+                        service extends from the Philippines to the global community.  
+                        We train you to become education specialists capable of working with multicultural learners 
+                        of diverse abilities and with learning communities of varying orientations.
                     </p>
                 </div>
             </div>
 
-            <!-- Right Column - Sponsors -->
+            <!-- RIGHT SIDE – SPONSORS -->
             <div class="sponsors-section">
                 <h2 class="sponsors-title">SPONSORS</h2>
-                
+
                 <div class="sponsors-grid">
-                    <div class="sponsor-item">
-                        <div class="sponsor-logo">
-                            <img src="{% static 'images/hcdc-logo.png' %}" alt="HCDC">
-                        </div>
-                        <p class="sponsor-name">HCDC</p>
-                    </div>
 
                     <div class="sponsor-item">
                         <div class="sponsor-logo">
@@ -70,8 +79,17 @@
                         </div>
                         <p class="sponsor-name">HCDC</p>
                     </div>
+
+                    <div class="sponsor-item">
+                        <div class="sponsor-logo">
+                            <img src="{% static 'images/hcdc-logo.png' %}" alt="HCDC">
+                        </div>
+                        <p class="sponsor-name">HCDC</p>
+                    </div>
+
                 </div>
             </div>
+
         </div>
     </div>
 </body>

@@ -38,7 +38,13 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     'main',
+    'account',
 ]
+
+# settings.py
+LOGIN_URL = '/account/login/'  # matches your urls.py
+LOGIN_REDIRECT_URL = '/'       # optional: where to go after login
+LOGOUT_REDIRECT_URL = '/account/login/'  # optional: after logout
 
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
@@ -117,7 +123,7 @@ USE_TZ = True
 
 import os
 
-STATIC_URL = 'static/'
+STATIC_URL = '/static/'
 STATICFILES_DIRS = [os.path.join(BASE_DIR, 'static')]
 
 

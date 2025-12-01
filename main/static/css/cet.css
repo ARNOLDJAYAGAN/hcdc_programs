@@ -170,7 +170,46 @@ body {
     color: #f57c00;
     font-weight: 700;
 }
+/* Top bar container */
+.top-bar {
+    width: 100%;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: flex-end;
+    background-color: #f5f5f5;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
 
+/* Top bar container */
+.top-bar {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    /* Moves the logout to the right */
+    padding: 15px 30px;
+    background-color: #f5f5f5;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+/* Logout button style */
+.logout-button {
+    background-color: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.logout-button:hover {
+    background-color: #e60000;
+    transform: translateY(-2px);
+}
 /* Responsive */
 @media (max-width: 968px) {
     .content-wrapper {
